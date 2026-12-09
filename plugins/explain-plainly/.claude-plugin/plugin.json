@@ -1,0 +1,11 @@
+{
+  "name": "explain-plainly",
+  "description": "PR の差分、実装内容、設計上の選択肢を、例え話を使わずに技術用語のままわかりやすく説明します。",
+  "author": {
+    "name": "kikeda1102"
+  },
+  "homepage": "https://github.com/kikeda1102/explain-plainly",
+  "repository": "https://github.com/kikeda1102/explain-plainly",
+  "license": "MIT",
+  "keywords": ["japanese", "explanation", "code-review", "skills"]
+}

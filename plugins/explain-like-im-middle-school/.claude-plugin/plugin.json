@@ -1,0 +1,15 @@
+{
+  "name": "explain-like-im-middle-school",
+  "description": "PR の差分、実装、技術用語やツールを、身近なたとえを使って中学生にもわかるように説明します。",
+  "author": {
+    "name": "kikeda1102"
+  },
+  "homepage": "https://github.com/kikeda1102/explain-plainly",
+  "repository": "https://github.com/kikeda1102/explain-plainly",
+  "license": "MIT",
+  "keywords": [
+    "japanese",
+    "explanation",
+    "education"
+  ]
+}

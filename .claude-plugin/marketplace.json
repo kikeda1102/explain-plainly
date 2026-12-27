@@ -1,6 +1,6 @@
 {
   "name": "explain-plainly",
-  "description": "実装や設計を技術用語のままわかりやすく説明する Claude Code プラグイン explain-plainly を配布します。",
+  "description": "実装や設計をわかりやすく説明する 2 つの Claude Code プラグイン（例え話を使わない explain-plainly と、使う explain-like-im-middle-school）を配布します。",
   "owner": {
     "name": "kikeda1102"
   },
@@ -9,6 +9,11 @@
       "name": "explain-plainly",
       "source": "./plugins/explain-plainly",
       "description": "PR の差分、実装内容、設計上の選択肢を、例え話を使わずに技術用語のままわかりやすく説明します。"
+    },
+    {
+      "name": "explain-like-im-middle-school",
+      "source": "./plugins/explain-like-im-middle-school",
+      "description": "PR の差分、実装、技術用語やツールを、身近なたとえを使って中学生にもわかるように説明します。"
     }
   ]
 }
